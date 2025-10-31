@@ -20,7 +20,7 @@ public class BoardPanel extends JPanel {
     private final int TILE_SIZE = 60;
     private final int BOARD_SIZE = 9;
     private final int SIDE_COLUMNS = 3; // 左右の持ち駒列数
-    private final int SIDE_ROWS = 5;    // 左右の持ち駒行数（高さ4マス）
+    private final int SIDE_ROWS = 5;    // 左右の持ち駒行数
     private final int SIDE_PADDING = 8;
 
     private GameBoard gameBoard;
